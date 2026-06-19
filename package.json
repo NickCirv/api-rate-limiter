@@ -20,6 +20,9 @@
     "proxy",
     "chaos"
   ],
+  "scripts": {
+    "test": "node --test"
+  },
   "license": "MIT",
   "author": "NickCirv",
   "repository": {
